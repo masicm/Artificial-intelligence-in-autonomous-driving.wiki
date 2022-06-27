@@ -6,5 +6,6 @@ With the help of [Carla](https://carla.org/) simulator we have made adaptive cru
 
 We have also used [YOLO](https://docs.ultralytics.com/) neural networks for real time traffic sign and object detection and recognition in order to make our manually controlled car follow speed limits.
 
-![image](https://user-images.githubusercontent.com/77195829/175993950-e3e15e46-4aa4-414e-a94f-41b60cde7b3a.png)
+![image](https://user-images.githubusercontent.com/77195829/175994187-ac9e0a77-9f6d-4da6-afa7-798a076da158.png)
+
 
