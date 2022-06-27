@@ -1,10 +1,10 @@
 # IT-Girls - student project Artifficial Intelligence in Autonomous Driving 2022/23
-##theme: Adaptive Cruise Control and Traffic Sign Recognition
+## theme: Adaptive Cruise Control and Traffic Sign Recognition
 
 
 First you should download and install Carla ([Carla installation](https://carla.readthedocs.io/en/latest/start_quickstart)). Then clone our repository. 
 
-###Steps to start the program:
+### Steps to start the program:
 * Open Anaconda cmd
 * Type: "conda activate myenv"
 * Move to folder in which your Carla simulator is located with the help of the "cd" command
