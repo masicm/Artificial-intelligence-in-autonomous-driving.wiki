@@ -1,4 +1,4 @@
-First you should download and install [Carla](https://carla.readthedocs.io/en/latest/start_quickstart)). Then clone our repository. 
+First you should download and install [Carla](https://carla.readthedocs.io/en/latest/start_quickstart). Then clone our repository. 
 
 ### Steps to start the program:
 * Open Anaconda cmd
