@@ -19,7 +19,7 @@ When our vehicle camera sensor displays traffic sign, we take information our YO
 
 In the end, we decided to use Carla obstacle detector sensor. With filtering detection output (taking into account only vehicle-type obstacles, and only those from our lane) we managed to get real time feedback which didn't slow down our simulation. We then marked those vehicle-type obstacles from our lane which were detected inside our safe distance as targets. 
 
-The only problem with this solution that sometimes occurred was falsely detecting vehicles from the other lane as targets when our dividing line was dashing (?????). 
+The only problem with this solution that sometimes occurred was falsely detecting vehicles from the other lane as targets when our dividing line was dashing. 
 
 ### Adjusting vehicle speed to maintain safe distance
 
